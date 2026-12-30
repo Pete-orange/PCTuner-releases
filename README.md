@@ -150,11 +150,14 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.16.3
+### 0.16.4
 
-- **The overlay turns off with your game.** When you close the game, PCTuner now notices it by itself. The button on the overlay page goes back to **Show overlay in game**, ready for next time.
+- Updated disclaimer.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.16.3**
+- The overlay turns off by itself when you close your game.
 
 **0.16.2**
 - Skipped items come back when you scan again.
