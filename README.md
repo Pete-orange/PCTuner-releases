@@ -36,14 +36,13 @@ The scan only looks. It doesn't change anything on your PC.
 
 After the scan, PCTuner takes you through what it found, starting with the biggest likely gain.
 
-<p align="center"><img src="images/steps.png" alt="The step by step page with four steps: Test, Fix, Test again and Play" width="760"></p>
+<p align="center"><img src="images/steps.png" alt="The step by step page with three steps: Test, Fix and Test again" width="760"></p>
 
 1. **Test.** See how fast your PC is now, so you can compare later.
 2. **Fix.** Each item shows its likely impact, risk and effort. Some Windows settings have a one-click fix, and the rest come with instructions.
-3. **Test again.** See if it made a difference.
-4. **Play.** Turn on the overlay and tune each game.
+3. **Test again.** See if it made a difference. Then you go to your report, which also has the overlay and recommended settings for your games.
 
-Not sure about something? Press **Skip for now**. To see everything at once, press **Go to the report**.
+Not sure about something? Press **Skip for now**. It stays in your report. To see everything at once, press **Go to the report**.
 
 - **Changed your mind?** One-click fixes are listed under "Changes you've made" in the report. Press **Undo** to go back.
 - **BIOS settings** come with a guide. The BIOS is the menu your PC has before Windows starts. PCTuner never changes it for you, and it tells you what to check first.
@@ -151,12 +150,16 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.16.1
+### 0.16.2
 
-- **One graph with everything.** The overlay's view with all details now draws frame time, graphics card, processor and memory on top of each other in one graph, each in its own colour. That makes it easier to see what happens at the same moment.
-- **Find your files.** The Settings page shows where PCTuner keeps your results, with a button that opens the folder.
+- **Skipped items come back.** When you scan again, everything you skipped is back in the list, so you can take another look.
+- **Straight to your report.** Step by step now ends after "Test again". The overlay and recommended settings are in the report.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.16.1**
+- One graph with everything in the overlay's view with all details.
+- The Settings page shows where PCTuner keeps your files.
 
 **0.16.0**
 - Ten colour themes, and a new look with a black background.
