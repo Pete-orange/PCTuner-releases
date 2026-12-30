@@ -63,7 +63,7 @@ The overlay shows how a game is running while you play.
 1. Start your game in **borderless** or **windowed** mode. The overlay can't appear over games in exclusive full screen.
 2. Switch to PCTuner, press **Game overlay** and choose your game.
 3. Press **Show overlay in game** and allow it when Windows asks. Windows only lets an app measure a game with your permission.
-4. Go back to your game.
+4. Go back to your game. When you close it, the overlay turns off by itself.
 
 | Keys | What they do |
 |---|---|
@@ -150,12 +150,15 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.16.2
+### 0.16.3
 
-- **Skipped items come back.** When you scan again, everything you skipped is back in the list, so you can take another look.
-- **Straight to your report.** Step by step now ends after "Test again". The overlay and recommended settings are in the report.
+- **The overlay turns off with your game.** When you close the game, PCTuner now notices it by itself. The button on the overlay page goes back to **Show overlay in game**, ready for next time.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.16.2**
+- Skipped items come back when you scan again.
+- Step by step ends at your report.
 
 **0.16.1**
 - One graph with everything in the overlay's view with all details.
