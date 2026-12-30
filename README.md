@@ -1,8 +1,10 @@
-<p align="center"><img src="images/banner.svg" alt="PCTuner. Find the speed your gaming PC is missing." width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="PCTuner" width="260"></p>
+
+<p align="center">A free Windows app that finds the performance settings your gaming PC is missing and helps you turn them on.</p>
 
 <p align="center"><a href="https://github.com/Pete-orange/PCTuner-releases/releases/latest"><img src="images/download.svg" alt="Download PCTuner for Windows" width="300"></a></p>
 
-<p align="center">Free to download, for Windows 10 and 11. There's nothing to install.</p>
+<p align="center">For Windows 10 and 11. There's nothing to install.</p>
 
 <p align="center">
 <a href="#get-started">Get started</a> ·
@@ -16,7 +18,7 @@
 
 ---
 
-Many gaming PCs are slower than they need to be because a setting was never turned on. PCTuner finds those settings, explains them in plain language and helps you turn them on.
+Many gaming PCs are slower than they need to be because a setting was never turned on. PCTuner checks yours, explains what it finds in plain language, and starts with what helps most.
 
 <p align="center"><img src="images/report.png" alt="A PCTuner report with 10 things to improve, starting with a monitor plugged into the wrong port" width="760"></p>
 
