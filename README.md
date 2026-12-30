@@ -69,9 +69,9 @@ The overlay shows how a game is running while you play.
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> | Go to the next view: readings, all details, recommended settings, hidden |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd> | Compare a game setting. Press it before you change the setting, then again after |
 
-<p align="center"><img src="images/overlay-details.png" alt="The overlay with all details and moving graphs" width="742"></p>
+<p align="center"><img src="images/overlay-details.png" alt="The overlay with all details, and one moving graph with a coloured line for each part" width="803"></p>
 
-<p align="center"><sub>The view with all details. The graphs move as you play.</sub></p>
+<p align="center"><sub>The view with all details. The graph moves as you play.</sub></p>
 
 <table align="center"><tr>
 <td align="center" valign="top"><img src="images/overlay-readings.png" alt="The small overlay with the main readings" width="228"><br><sub>Readings</sub></td>
@@ -124,7 +124,7 @@ The update button in PCTuner turns green when there's a new version. It opens th
 </details>
 <details><summary><b>Where does it keep my files?</b></summary><br>
 
-Your results, your choices and the list of changes it can undo are in one folder on your PC. To get there:
+Your results, your choices and the list of changes it can undo are in one folder on your PC. In PCTuner, press **Settings**, then **Open the folder** under "Your files". To get there yourself:
 
 1. Press <kbd>Windows</kbd> + <kbd>R</kbd>.
 2. Type or paste `%LOCALAPPDATA%\PCTuner`
@@ -149,18 +149,20 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.16.0
+### 0.16.1
 
-- **Ten colour themes.** PCTuner has a new look, with a black background and bright dials, graphs and buttons. Pick another theme at the top of the new Settings page. It changes the game overlay too.
-- **Advice for the games you have.** PCTuner finds your games from Steam, Epic Games and GOG. For many Unreal Engine games and Path of Exile 2, it can also read the settings you use now and say what to change, such as "Ultra → High". It only reads these files and never changes them. Other games get general advice for now.
-- **Moving graphs in the overlay.** The view with all details now shows FPS, frame time, graphics card, card memory and processor as they change.
-- **Step by step after a scan.** PCTuner takes you through one thing at a time: test, fix, test again and play. You can skip it and go straight to the report.
-- **Learns from your own tests.** Compare a game setting before and after, and the advice for that game uses what you found.
-- **Your own keys.** Change any key PCTuner uses on the Settings page, in case a game already uses it.
-- **Slowest 0.1% of frames**, next to the slowest 1%, to show rare stutters.
-- "Not for me" is now "Skip for now".
+- **One graph with everything.** The overlay's view with all details now draws frame time, graphics card, processor and memory on top of each other in one graph, each in its own colour. That makes it easier to see what happens at the same moment.
+- **Find your files.** The Settings page shows where PCTuner keeps your results, with a button that opens the folder.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.16.0**
+- Ten colour themes, and a new look with a black background.
+- PCTuner finds your games. For many of them it also shows the settings you use now.
+- Moving graphs in the overlay, and the slowest 0.1% of frames.
+- Step by step after a scan.
+- Advice that learns from your own tests.
+- You can change the keys.
 
 **0.15.1**
 - Short names such as FPS now show what the letters stand for.
