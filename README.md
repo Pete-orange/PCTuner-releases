@@ -67,17 +67,17 @@ The overlay shows how a game is running while you play.
 
 | Keys | What they do |
 |---|---|
-| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> | Go to the next view: readings, all details, recommended settings, hidden |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> | Go to the next view: readings, all details, readings with recommended settings, hidden |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd> | Compare a game setting. Press it before you change the setting, then again after |
 
-<p align="center"><img src="images/overlay-details.png" alt="The overlay with all details, and one moving graph with a coloured line for each part" width="803"></p>
-
-<p align="center"><sub>The view with all details. The graph moves as you play.</sub></p>
-
 <table align="center"><tr>
-<td align="center" valign="top"><img src="images/overlay-readings.png" alt="The small overlay with the main readings" width="228"><br><sub>Readings</sub></td>
-<td align="center" valign="top"><img src="images/overlay-settings.png" alt="The overlay with recommended settings, such as Shadows from Ultra to Medium" width="318"><br><sub>Recommended settings</sub></td>
+<td align="center" valign="top" rowspan="2"><img src="images/overlay-details.png" alt="The overlay with all details in one column, and one moving graph with a coloured line for each part" width="250"><br><sub>All details. The graph moves as you play.</sub></td>
+<td align="center" valign="top"><img src="images/overlay-readings.png" alt="The small overlay with the main readings" width="200"><br><sub>Readings</sub></td>
+</tr><tr>
+<td align="center" valign="top"><img src="images/overlay-settings.png" alt="The readings, and next to them recommended settings such as Shadows from Ultra to Medium" width="480"><br><sub>Readings with recommended settings</sub></td>
 </tr></table>
+
+In a game, the box is see-through. Under **Size** on the **Game overlay** page you can choose how much, and whether all details show next to the recommended settings.
 
 ## Get settings for each game
 
@@ -92,7 +92,7 @@ On the **Game overlay** page, open **Recommended settings** and choose a game. S
 
 ## Make it yours
 
-Press **Settings** in the report to choose one of ten colour themes, change any of the keys, or move the overlay to another corner.
+Press **Settings** in the report to choose one of ten colour themes, change any of the keys, move the overlay to another corner, or make it more see-through.
 
 <p align="center"><img src="images/themes.png" alt="The ten colour themes: Ice, Volt, Cobalt, Redline, Ember, Gold, Ultraviolet, Hot pink, Mint and Synth" width="760"></p>
 
@@ -150,11 +150,17 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.16.4
+### 0.17.0
 
-- Updated disclaimer.
+- **See more of your game.** The overlay's box is more see-through, and a slider lets you choose how much.
+- **All details in one column.** They now go down one side of the screen instead of across it.
+- **Recommended settings next to your readings.** You can watch your FPS while you change them. If you like, all details can show there instead.
+- **One background for every theme.** All ten now have the same dark grey.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.16.4**
+- Updated disclaimer.
 
 **0.16.3**
 - The overlay turns off by itself when you close your game.
