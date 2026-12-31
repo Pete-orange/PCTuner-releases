@@ -39,11 +39,12 @@ After the scan, PCTuner takes you through what it found, starting with the bigge
 <p align="center"><img src="images/steps.png" alt="The step by step page with three steps: Test, Fix and Test again" width="760"></p>
 
 1. **Test.** See how fast your PC is now, so you can compare later.
-2. **Fix.** Each item shows its likely impact, risk and effort. Some Windows settings have a one-click fix, and the rest come with instructions.
+2. **Fix.** The ring turns green piece by piece as PCTuner confirms your fixes. Each item shows its likely impact, risk and effort. Some Windows settings have a one-click fix, and the rest come with instructions.
 3. **Test again.** See if it made a difference. Then you go to your report, which also has the overlay and recommended settings for your games.
 
 Not sure about something? Press **Skip for now**. It stays in your report. To see everything at once, press **Go to the report**.
 
+- **Your system**, near the top of the report, lists your processor, graphics card, memory, monitor, graphics driver and Windows version.
 - **Changed your mind?** One-click fixes are listed under "Changes you've made" in the report. Press **Undo** to go back.
 - **BIOS settings** come with a guide. The BIOS is the menu your PC has before Windows starts. PCTuner never changes it for you, and it tells you what to check first.
 - **Don't know a word?** Point at any word with a dotted line to see what it means.
@@ -54,7 +55,9 @@ Press **Speed test** to run a short 3D test before and after a change. You don't
 
 <p align="center"><img src="images/speed-test.png" alt="Speed test results with a dial and a graph for each part, before and after a change" width="760"></p>
 
-You can also test a real game: press **Test a game instead** further down the same page.
+You can also test a real game: press **Test a game instead** further down the same page. Each test joins that game's FPS history, where you can note what you changed.
+
+<p align="center"><img src="images/fps-history.png" alt="A graph with a dot for each test of a game, rising from 71 to 114 FPS" width="760"></p>
 
 ## Watch your games live
 
@@ -89,6 +92,16 @@ You can also choose whether to include DLSS, which is called FSR or XeSS on some
 - Drawbacks: the picture may not look as sharp, and it can cause input lag, mostly with frame generation.
 
 <p align="center"><img src="images/game-settings.png" alt="Recommended settings for a game, with what each one is now and what to change it to" width="640"></p>
+
+The meter shows how close the game is to your goal. PCTuner only uses speeds it has measured, so play with the overlay on or test the game first.
+
+Further down, the **Test board** shows what each setting did in that game. To test one:
+
+1. Click its tile, and turn the overlay on.
+2. In the game, stand still somewhere busy and press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd>. Wait for two beeps.
+3. Change only that setting in the game, go back to the same spot and press the keys again.
+
+<p align="center"><img src="images/test-board.png" alt="The test board with a tile for each setting, such as Shadows: 23% faster" width="640"></p>
 
 - PCTuner finds your games from Steam, Epic Games and GOG.
 - For many Unreal Engine games and Path of Exile 2, it also shows what each setting is now. Other games get general advice for now.
@@ -157,13 +170,24 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.20.0
+### 0.23.0
 
-- **Choose any key, or up to three together.** Hold them and let go. The Settings page warns you about keys your game may need.
-- **The colour themes are in a drop-down list.** That keeps the Settings page shorter.
-- **The overlay's keys only work in your game.** Other programs can use the same keys again.
+- **See how close you are to your goal.** A meter compares your game's speed with the frame rate you're aiming for.
+- **A test board for each game.** It shows which settings you've tested, what each one did, and which to try next.
+- **FPS history.** Every full test of a game is a dot on a graph, with your own note.
+- **BIOS guides without tick boxes.** The warnings now show above the steps.
+- **A clearer report.** The first thing to fix stands out, the rest are short rows, and one button shows what to do next.
+- **Watch the ring turn green.** Step by step fills in a piece each time PCTuner confirms a fix.
+- **Test results in large letters.** They start with the clearest change.
+- **See what's in your PC.** Your processor, graphics card, memory, monitor, driver and Windows version are on the start screen and in the report.
+- **Shorter expanded details in the overlay.** They no longer list what's in your PC.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.20.0**
+- Choose any key for the overlay, or up to three together.
+- The colour themes are in a drop-down list.
+- The overlay's keys only work in your game.
 
 **0.19.0**
 - You can choose what the expanded details show.
