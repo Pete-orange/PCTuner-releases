@@ -166,7 +166,7 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## Good to know
 
-- This is an early version. It has mostly been tested on one Windows 10 PC, and the overlay hasn't been tested in real games yet.
+- This is an early version. It has mostly been tested on one Windows 10 PC.
 - Changing settings carries some risk, and you're responsible for the changes you make. The app shows the full disclaimer when you first open it.
 - Only download PCTuner from this page.
 
