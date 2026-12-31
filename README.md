@@ -10,7 +10,7 @@
 <a href="#get-started">Get started</a> ·
 <a href="#fix-one-thing-at-a-time">Fix things</a> ·
 <a href="#see-if-it-helped">Speed test</a> ·
-<a href="#watch-your-games-live">Game overlay</a> ·
+<a href="#watch-your-games-live">Live monitor overlay</a> ·
 <a href="#get-settings-for-each-game">Game settings</a> ·
 <a href="#questions">Questions</a> ·
 <a href="#whats-changed">What's changed</a>
@@ -20,7 +20,7 @@
 
 Many gaming PCs are slower than they need to be because a setting was never turned on. PCTuner checks yours, explains what it finds in plain language, and starts with what helps most.
 
-<p align="center"><img src="images/report.png" alt="A PCTuner report with 10 things to improve, starting with a monitor plugged into the wrong port" width="760"></p>
+<p align="center"><img src="images/report.png" alt="The PCTuner dashboard with 10 things to improve, starting with a monitor plugged into the wrong port" width="760"></p>
 
 <p align="center"><sub>Pictures on this page show example PCs and made-up results.</sub></p>
 
@@ -40,18 +40,22 @@ After the scan, PCTuner takes you through what it found, starting with the bigge
 
 1. **Test.** See how fast your PC is now, so you can compare later.
 2. **Fix.** The ring turns green piece by piece as PCTuner confirms your fixes. Each item shows its likely impact, risk and effort. Some Windows settings have a one-click fix, and the rest come with instructions.
-3. **Test again.** See if it made a difference. Then you go to your report, which also has the overlay and recommended settings for your games.
+3. **Test again.** See if it made a difference.
 
-Not sure about something? Press **Skip for now**. It stays in your report. To see everything at once, press **Go to the report**.
+Then PCTuner takes one last look at your PC and shows how it went: what you fixed, what your PC looked like before, and whether it got faster. From there, go on to the **Live monitor overlay** or **See my dashboard**, or close PCTuner.
 
-- **Your system**, near the top of the report, lists your processor, graphics card, memory, monitor, graphics driver and Windows version.
-- **Changed your mind?** One-click fixes are listed under "Changes you've made" in the report. Press **Undo** to go back.
+<p align="center"><img src="images/finish.png" alt="The finish page: 2 things fixed, a ring that went from 2 to 4 out of 13, and a test that got 20% faster" width="760"></p>
+
+Not sure about something? Press **Skip for now**. It stays on your **Dashboard**, the page with all your results, fixes, tests and tips. To go there right away, press **Go to the dashboard**.
+
+- **Your system**, near the top of the dashboard, lists your processor, graphics card, memory, monitor, graphics driver and Windows version.
+- **Changed your mind?** One-click fixes are listed under "Changes you can undo" on the dashboard. Press **Undo** to go back.
 - **BIOS settings** come with a guide. The BIOS is the menu your PC has before Windows starts. PCTuner never changes it for you, and it tells you what to check first.
 - **Don't know a word?** Point at any word with a dotted line to see what it means.
 
 ## See if it helped
 
-Press **Speed test** to run a short 3D test before and after a change. You don't need a game for it. It fills your screen for about a minute, so close other programs first.
+Press **PC speed test** to run a short 3D test before and after a change. You don't need a game for it. It fills your screen for about a minute, so close other programs first.
 
 <p align="center"><img src="images/speed-test.png" alt="Speed test results with a dial and a graph for each part, before and after a change" width="760"></p>
 
@@ -64,7 +68,7 @@ You can also test a real game: press **Test a game instead** further down the sa
 The overlay shows how a game is running while you play.
 
 1. Start your game in **borderless** or **windowed** mode. The overlay can't appear over games in exclusive full screen.
-2. Switch to PCTuner, press **Game overlay** and choose your game.
+2. Switch to PCTuner, press **Live monitor overlay** and choose your game.
 3. Press **Show overlay in game** and allow it when Windows asks. Windows only lets an app measure a game with your permission.
 4. Go back to your game. When you close it, the overlay turns off by itself.
 
@@ -80,11 +84,11 @@ The overlay shows how a game is running while you play.
 <td align="center" valign="top"><img src="images/overlay-settings.png" alt="The readings, and next to them recommended settings such as Shadows from Ultra to Medium" width="440"><br><sub>Readings with recommended settings</sub></td>
 </tr></table>
 
-In a game, the box is see-through. On the **Game overlay** page you can choose how much, which view it starts with, what the expanded details show, and whether they show next to the recommended settings.
+In a game, the box is see-through. Open **Change how it looks** on the overlay page to choose how much, which view it starts with, what the expanded details show, and whether they show next to the recommended settings.
 
 ## Get settings for each game
 
-On the **Game overlay** page, open **Recommended settings** and choose a game. Say whether you want it smoother or better looking, and what frame rate you're aiming for.
+On the **Live monitor overlay** page, open **Recommended settings** and choose a game. Say whether you want it smoother or better looking, and what FPS you're aiming for.
 
 You can also choose whether to include DLSS, which is called FSR or XeSS on some cards:
 
@@ -95,7 +99,7 @@ You can also choose whether to include DLSS, which is called FSR or XeSS on some
 
 The meter shows how close the game is to your goal. PCTuner only uses speeds it has measured, so play with the overlay on or test the game first.
 
-Further down, the **Test board** shows what each setting did in that game. To test one:
+Further down, **Test one setting at a time** shows what each setting did in that game. To test one:
 
 1. Click its tile, and turn the overlay on.
 2. In the game, stand still somewhere busy and press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd>. Wait for two beeps.
@@ -110,7 +114,7 @@ Further down, the **Test board** shows what each setting did in that game. To te
 
 ## Make it yours
 
-Press **Settings** in the report to choose one of ten colour themes, change any of the keys, move the overlay to another corner, or make it more see-through. The background can be **Dark**, **Light** or **Follow theme**, which gives each theme a dark colour that goes with it. The overlay in your games always stays dark.
+Press **Settings** on the dashboard to choose one of ten colour themes, change any of the keys, move the overlay to another corner, or make it more see-through. The background can be **Dark**, **Light** or **Follow theme**, which gives each theme a dark colour that goes with it. The overlay in your games always stays dark.
 
 To change a key, hold the new one, or up to three together such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>, and let go. A single key works for the overlay too, but an F key or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> with another key is safer. Your game may not get a key that the overlay uses, so a key you play or type with would stop working there.
 
@@ -170,12 +174,23 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.24.0
+### 0.25.0
 
-- **More colour from your theme.** Titles, icons, button edges, boxes and arrows now follow the theme too, not only the main buttons and graphs.
-- **Choose your background.** Dark, light, or a colour that goes with your theme.
+- **A proper finish for step by step.** After the last test you see what you fixed and what difference it made, instead of leaving the steps right away.
+- **Clearer names.** The report page is now the Dashboard, and the game overlay is now the Live monitor overlay.
+- **A simpler overlay page.** Pick your game, press one button, and open the rest only when you need it.
+- **Clearer pages for beginners.** Recommended settings come first on their page, warnings are above the buttons, and the BIOS guide says how to leave without saving.
+- **Better advice about FPS limits.** The overlay now spots an FPS limit at any number, and no longer blames your processor for it.
+- **No more blank game list.** Recommended settings always shows which game the advice is for.
+- **Your result first.** After a game test, the page goes straight to the result.
+- **One setting for animations.** Buttons now move slightly when pressed. You can turn that off in Settings, along with the moving dials and graphs and the animated scan.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.24.0**
+
+- More colour from your theme. Titles, icons, button edges, boxes and arrows follow it too.
+- Choose your background. Dark, light, or a colour that goes with your theme.
 
 **0.23.1**
 - A simpler start. The disclaimer has one Okay button, and PCTuner waits until you press Scan my PC.
