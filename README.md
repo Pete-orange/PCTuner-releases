@@ -67,17 +67,17 @@ The overlay shows how a game is running while you play.
 
 | Keys | What they do |
 |---|---|
-| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> | Go to the next view: only FPS, readings, all details, readings with recommended settings, hidden |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> | Go to the next view: only FPS, readings, expanded details, readings with recommended settings, hidden |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd> | Compare a game setting. Press it before you change the setting, then again after |
 
 <table align="center"><tr>
-<td align="center" valign="top" rowspan="2"><img src="images/overlay-details.png" alt="The overlay with all details in two columns, and one moving graph with a coloured line for each part" width="400"><br><sub>All details. The graph moves as you play.</sub></td>
+<td align="center" valign="top" rowspan="2"><img src="images/overlay-details.png" alt="The overlay with expanded details in two columns, and one moving graph with a coloured line for each part" width="400"><br><sub>Expanded details. The graph moves as you play.</sub></td>
 <td align="center" valign="top"><img src="images/overlay-readings.png" alt="The small overlay with the main readings" width="220"><br><sub>Readings</sub></td>
 </tr><tr>
 <td align="center" valign="top"><img src="images/overlay-settings.png" alt="The readings, and next to them recommended settings such as Shadows from Ultra to Medium" width="440"><br><sub>Readings with recommended settings</sub></td>
 </tr></table>
 
-In a game, the box is see-through. On the **Game overlay** page you can choose how much, which view it starts with, and whether all details show next to the recommended settings.
+In a game, the box is see-through. On the **Game overlay** page you can choose how much, which view it starts with, what the expanded details show, and whether they show next to the recommended settings.
 
 ## Get settings for each game
 
@@ -155,13 +155,16 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.18.0
+### 0.19.0
 
-- **Easier to read in a game.** The overlay's text is bigger, numbers sit close to their names, and all details show in two columns.
-- **A view with only FPS.** The keys go to it like any other view.
-- **DLSS is up to you.** Untick it to leave it out of the recommended settings.
+- **Choose what the expanded details show.** This view was called "all details" before. Tick the groups you want. FPS and the main graph always stay.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.18.0**
+- Bigger text in the overlay, with numbers close to their names.
+- A view with only FPS.
+- You can leave DLSS out of the recommended settings.
 
 **0.17.0**
 - The overlay's box is more see-through, and you can choose how much.
@@ -179,7 +182,7 @@ Your results, your choices and the list of changes it can undo are in one folder
 - Step by step ends at your report.
 
 **0.16.1**
-- One graph with everything in the overlay's view with all details.
+- One graph with everything in the overlay's view with expanded details.
 - The Settings page shows where PCTuner keeps your files.
 
 **0.16.0**
@@ -195,7 +198,7 @@ Your results, your choices and the list of changes it can undo are in one folder
 - The overlay page explains why Windows asks for permission.
 
 **0.15.0**
-- Four overlay views, including all details and recommended settings.
+- Four overlay views, including expanded details and recommended settings.
 - A frame rate goal for each PC.
 - The overlay stays on during game tests.
 
