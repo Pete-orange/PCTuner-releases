@@ -28,7 +28,7 @@ Many gaming PCs are slower than they need to be because a setting was never turn
 
 1. **[Download PCTuner.exe](https://github.com/Pete-orange/PCTuner-releases/releases/latest)** and open it.
 2. Windows may show a warning, because PCTuner isn't signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
-3. Read the disclaimer, then press **Accept and scan my PC**.
+3. Read the first page and press **Okay**, then press **Scan my PC**.
 
 The scan only looks. It doesn't change anything on your PC.
 
@@ -163,26 +163,30 @@ Your results, your choices and the list of changes it can undo are in one folder
 ## Good to know
 
 - This is an early version. It has mostly been tested on one Windows 10 PC, and the overlay hasn't been tested in real games yet.
-- Changing settings carries some risk, and you're responsible for the changes you make. The app shows the full disclaimer before the first scan.
+- Changing settings carries some risk, and you're responsible for the changes you make. The app shows the full disclaimer when you first open it.
 - Only download PCTuner from this page.
 
 ---
 
 ## What's changed
 
-### 0.23.0
+### 0.23.1
 
-- **See how close you are to your goal.** A meter compares your game's speed with the frame rate you're aiming for.
-- **A test board for each game.** It shows which settings you've tested, what each one did, and which to try next.
-- **FPS history.** Every full test of a game is a dot on a graph, with your own note.
-- **BIOS guides without tick boxes.** The warnings now show above the steps.
-- **A clearer report.** The first thing to fix stands out, the rest are short rows, and one button shows what to do next.
-- **Watch the ring turn green.** Step by step fills in a piece each time PCTuner confirms a fix.
-- **Test results in large letters.** They start with the clearest change.
-- **See what's in your PC.** Your processor, graphics card, memory, monitor, driver and Windows version are on the start screen and in the report.
-- **Shorter expanded details in the overlay.** They no longer list what's in your PC.
+- **A simpler start.** The disclaimer has one Okay button, and PCTuner waits until you press Scan my PC.
+- **Updated disclaimer.**
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.23.0**
+- See how close you are to your goal. A meter compares your game's speed with the frame rate you're aiming for.
+- A test board for each game. It shows which settings you've tested, what each one did, and which to try next.
+- FPS history. Every full test of a game is a dot on a graph, with your own note.
+- BIOS guides without tick boxes. The warnings now show above the steps.
+- A clearer report. The first thing to fix stands out, the rest are short rows, and one button shows what to do next.
+- Watch the ring turn green. Step by step fills in a piece each time PCTuner confirms a fix.
+- Test results in large letters. They start with the clearest change.
+- See what's in your PC. Your processor, graphics card, memory, monitor, driver and Windows version are on the start screen and in the report.
+- Shorter expanded details in the overlay. They no longer list what's in your PC.
 
 **0.20.0**
 - Choose any key for the overlay, or up to three together.
