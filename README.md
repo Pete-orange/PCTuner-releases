@@ -67,21 +67,26 @@ The overlay shows how a game is running while you play.
 
 | Keys | What they do |
 |---|---|
-| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> | Go to the next view: readings, all details, readings with recommended settings, hidden |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> | Go to the next view: only FPS, readings, all details, readings with recommended settings, hidden |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd> | Compare a game setting. Press it before you change the setting, then again after |
 
 <table align="center"><tr>
-<td align="center" valign="top" rowspan="2"><img src="images/overlay-details.png" alt="The overlay with all details in one column, and one moving graph with a coloured line for each part" width="250"><br><sub>All details. The graph moves as you play.</sub></td>
-<td align="center" valign="top"><img src="images/overlay-readings.png" alt="The small overlay with the main readings" width="200"><br><sub>Readings</sub></td>
+<td align="center" valign="top" rowspan="2"><img src="images/overlay-details.png" alt="The overlay with all details in two columns, and one moving graph with a coloured line for each part" width="400"><br><sub>All details. The graph moves as you play.</sub></td>
+<td align="center" valign="top"><img src="images/overlay-readings.png" alt="The small overlay with the main readings" width="220"><br><sub>Readings</sub></td>
 </tr><tr>
-<td align="center" valign="top"><img src="images/overlay-settings.png" alt="The readings, and next to them recommended settings such as Shadows from Ultra to Medium" width="480"><br><sub>Readings with recommended settings</sub></td>
+<td align="center" valign="top"><img src="images/overlay-settings.png" alt="The readings, and next to them recommended settings such as Shadows from Ultra to Medium" width="440"><br><sub>Readings with recommended settings</sub></td>
 </tr></table>
 
-In a game, the box is see-through. Under **Size** on the **Game overlay** page you can choose how much, and whether all details show next to the recommended settings.
+In a game, the box is see-through. On the **Game overlay** page you can choose how much, which view it starts with, and whether all details show next to the recommended settings.
 
 ## Get settings for each game
 
 On the **Game overlay** page, open **Recommended settings** and choose a game. Say whether you want it smoother or better looking, and what frame rate you're aiming for.
+
+You can also choose whether to include DLSS, which is called FSR or XeSS on some cards:
+
+- Benefits: DLSS can raise FPS a lot, often with little visible difference on its Quality setting. Its frame generation makes motion look smoother, and works best when the game already runs at 60 FPS or more.
+- Drawbacks: the picture may not look as sharp, and it can cause input lag, mostly with frame generation.
 
 <p align="center"><img src="images/game-settings.png" alt="Recommended settings for a game, with what each one is now and what to change it to" width="640"></p>
 
@@ -150,14 +155,18 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.17.0
+### 0.18.0
 
-- **See more of your game.** The overlay's box is more see-through, and a slider lets you choose how much.
-- **All details in one column.** They now go down one side of the screen instead of across it.
-- **Recommended settings next to your readings.** You can watch your FPS while you change them. If you like, all details can show there instead.
-- **One background for every theme.** All ten now have the same dark grey.
+- **Easier to read in a game.** The overlay's text is bigger, numbers sit close to their names, and all details show in two columns.
+- **A view with only FPS.** The keys go to it like any other view.
+- **DLSS is up to you.** Untick it to leave it out of the recommended settings.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.17.0**
+- The overlay's box is more see-through, and you can choose how much.
+- Recommended settings show next to your readings.
+- Every theme has the same dark grey background.
 
 **0.16.4**
 - Updated disclaimer.
