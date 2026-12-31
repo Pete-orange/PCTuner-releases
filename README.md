@@ -99,7 +99,9 @@ You can also choose whether to include DLSS, which is called FSR or XeSS on some
 
 Press **Settings** in the report to choose one of ten colour themes, change any of the keys, move the overlay to another corner, or make it more see-through.
 
-<p align="center"><img src="images/themes.png" alt="The ten colour themes: Ice, Volt, Cobalt, Redline, Ember, Gold, Ultraviolet, Hot pink, Mint and Synth" width="760"></p>
+To change a key, hold the new one, or up to three together such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>, and let go. A single key works for the overlay too, but an F key or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> with another key is safer. Your game may not get a key that the overlay uses, so a key you play or type with would stop working there.
+
+<p align="center"><img src="images/themes.png" alt="The ten colour themes: Ice, Volt, Cobalt, Redline, Ember, Gold, Ultraviolet, Hot pink, Mint and Synth" width="260"></p>
 
 ## Questions
 
@@ -155,11 +157,16 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.19.0
+### 0.20.0
 
-- **Choose what the expanded details show.** This view was called "all details" before. Tick the groups you want. FPS and the main graph always stay.
+- **Choose any key, or up to three together.** Hold them and let go. The Settings page warns you about keys your game may need.
+- **The colour themes are in a drop-down list.** That keeps the Settings page shorter.
+- **The overlay's keys only work in your game.** Other programs can use the same keys again.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.19.0**
+- You can choose what the expanded details show.
 
 **0.18.0**
 - Bigger text in the overlay, with numbers close to their names.
