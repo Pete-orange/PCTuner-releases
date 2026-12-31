@@ -110,7 +110,7 @@ Further down, the **Test board** shows what each setting did in that game. To te
 
 ## Make it yours
 
-Press **Settings** in the report to choose one of ten colour themes, change any of the keys, move the overlay to another corner, or make it more see-through.
+Press **Settings** in the report to choose one of ten colour themes, change any of the keys, move the overlay to another corner, or make it more see-through. The background can be **Dark**, **Light** or **Follow theme**, which gives each theme a dark colour that goes with it. The overlay in your games always stays dark.
 
 To change a key, hold the new one, or up to three together such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>, and let go. A single key works for the overlay too, but an F key or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> with another key is safer. Your game may not get a key that the overlay uses, so a key you play or type with would stop working there.
 
@@ -170,12 +170,16 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.23.1
+### 0.24.0
 
-- **A simpler start.** The disclaimer has one Okay button, and PCTuner waits until you press Scan my PC.
-- **Updated disclaimer.**
+- **More colour from your theme.** Titles, icons, button edges, boxes and arrows now follow the theme too, not only the main buttons and graphs.
+- **Choose your background.** Dark, light, or a colour that goes with your theme.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.23.1**
+- A simpler start. The disclaimer has one Okay button, and PCTuner waits until you press Scan my PC.
+- Updated disclaimer.
 
 **0.23.0**
 - See how close you are to your goal. A meter compares your game's speed with the frame rate you're aiming for.
