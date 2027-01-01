@@ -57,6 +57,8 @@ Not sure about something? Press **Skip for now**. It stays on your **Dashboard**
 
 Press **PC speed test** to run a short 3D test before and after a change. You don't need a game for it. It fills your screen for about a minute, so close other programs first.
 
+Not every fix makes this number go up. A higher refresh rate and G-Sync make motion smoother without raising FPS, and some fixes only help in certain games. When you've fixed something the test can't show, PCTuner says so next to your result.
+
 <p align="center"><img src="images/speed-test.png" alt="Speed test results with a dial and a graph for each part, before and after a change" width="760"></p>
 
 You can also test a real game: press **Test a game instead** further down the same page. Each test joins that game's FPS history, where you can note what you changed.
@@ -174,15 +176,20 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.25.1
+### 0.26.0
 
-- **Test again after restarting a game.** Some settings need the game to restart. PCTuner now finds the game again by itself, and says so if it isn't running.
-- **Fairer advice from your own tests.** A comparison that was interrupted no longer affects the next one.
-- **Only one PCTuner at a time.** Opening it twice brings the open one to the front, so your saved results can't be overwritten.
-- **No guessing about SSDs.** If Windows doesn't say what kind of drive you have, PCTuner tells you that.
-- **A faster game list.** The page for testing a game opens sooner.
+- **Know what the speed test can't show.** Some fixes, such as a higher refresh rate, don't change FPS. The result now names them and says why, so they don't look like they failed.
+- **A heavier speed test for the fastest graphics cards.** PCTuner moves up to it by itself when a card has enough room. Your saved results still count.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.25.1**
+
+- Test again after restarting a game. Some settings need the game to restart. PCTuner now finds the game again by itself, and says so if it isn't running.
+- Fairer advice from your own tests. A comparison that was interrupted no longer affects the next one.
+- Only one PCTuner at a time. Opening it twice brings the open one to the front, so your saved results can't be overwritten.
+- No guessing about SSDs. If Windows doesn't say what kind of drive you have, PCTuner tells you that.
+- A faster game list. The page for testing a game opens sooner.
 
 **0.25.0**
 
