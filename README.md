@@ -174,18 +174,26 @@ Your results, your choices and the list of changes it can undo are in one folder
 
 ## What's changed
 
-### 0.25.0
+### 0.25.1
 
-- **A proper finish for step by step.** After the last test you see what you fixed and what difference it made, instead of leaving the steps right away.
-- **Clearer names.** The report page is now the Dashboard, and the game overlay is now the Live monitor overlay.
-- **A simpler overlay page.** Pick your game, press one button, and open the rest only when you need it.
-- **Clearer pages for beginners.** Recommended settings come first on their page, warnings are above the buttons, and the BIOS guide says how to leave without saving.
-- **Better advice about FPS limits.** The overlay now spots an FPS limit at any number, and no longer blames your processor for it.
-- **No more blank game list.** Recommended settings always shows which game the advice is for.
-- **Your result first.** After a game test, the page goes straight to the result.
-- **One setting for animations.** Buttons now move slightly when pressed. You can turn that off in Settings, along with the moving dials and graphs and the animated scan.
+- **Test again after restarting a game.** Some settings need the game to restart. PCTuner now finds the game again by itself, and says so if it isn't running.
+- **Fairer advice from your own tests.** A comparison that was interrupted no longer affects the next one.
+- **Only one PCTuner at a time.** Opening it twice brings the open one to the front, so your saved results can't be overwritten.
+- **No guessing about SSDs.** If Windows doesn't say what kind of drive you have, PCTuner tells you that.
+- **A faster game list.** The page for testing a game opens sooner.
 
 <details><summary><b>Earlier versions</b></summary>
+
+**0.25.0**
+
+- A proper finish for step by step. After the last test you see what you fixed and what difference it made, instead of leaving the steps right away.
+- Clearer names. The report page is now the Dashboard, and the game overlay is now the Live monitor overlay.
+- A simpler overlay page. Pick your game, press one button, and open the rest only when you need it.
+- Clearer pages for beginners. Recommended settings come first on their page, warnings are above the buttons, and the BIOS guide says how to leave without saving.
+- Better advice about FPS limits. The overlay now spots an FPS limit at any number, and no longer blames your processor for it.
+- No more blank game list. Recommended settings always shows which game the advice is for.
+- Your result first. After a game test, the page goes straight to the result.
+- One setting for animations. Buttons now move slightly when pressed. You can turn that off in Settings, along with the moving dials and graphs and the animated scan.
 
 **0.24.0**
 
